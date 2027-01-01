@@ -122,8 +122,8 @@ export default function Projects() {
                         </div>
                     </div>
                 </div>
-
-                {/* Daily-Philosophy project */}
+{/* 
+                Daily-Philosophy project 
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 items-end">
                     <div className="md:col-span-3 space-y-3">
                         <div className="flex items-center gap-2">
@@ -152,7 +152,7 @@ export default function Projects() {
                            />
                         </div>
                     </div>
-                </div>    
+                </div>     */}
 
 
                 {/* Notepad project */}
