@@ -173,30 +173,6 @@ you stacked the stones,
 `
   },
       {
-    slug: 'breathes-for-a-homesick-home',
-    title: 'Breathes for a Homesick Home',
-    date: 'March 8, 2024',
-    content: `
-from ear to ear the mask sits still
-I'd like to breathe without the stitch in my ribs
-to learn the warmth they speak of but seldom hold
-is it so hard to lift?
-what of the salt I've spent?
-prayers go out and fold back in
-the room does not rearrange
-the clock keeps one note
-
-let the echoes stop
-the corridor loops on itself
-I think of leaving the page blank
-yet, God, I'd stay to catch a glint
-do You hear the rain inside my throat?
-this ache, this ache
-let it loosen
-I wasn't shaped for such storms
-`
-  },
-      {
     slug: 'feeling-the-ugliest-ive-ever-felt',
     title: 'Feeling the Ugliest I\'ve Ever Felt',
     date: 'April 4, 2024',
